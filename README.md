@@ -217,6 +217,7 @@
 * [ChatGPT Resume Prompts](https://github.com/f/awesome-chatgpt-prompts) — Collection of prompts for resume writing with ChatGPT. **🟢 🤖**
 * [Resume.io AI Writer](https://resume.io/ai-resume-writer) — AI-powered resume content generation. **🤖 💼**
 * [Kickresume AI Writer](https://www.kickresume.com/en/ai-resume-writer/) — GPT-powered resume section generator. **🤖 💼**
+* [mon-cv-ia.fr](https://mon-cv-ia.fr/) — French-language resume reviewer that tailors a CV to a job posting, compares keywords with the ad and exports an ATS-readable PDF; changes are accepted or rejected one by one. **🌐 🤖 💼**
 
 [⬆️ Back to top](#-table-of-contents)
 
